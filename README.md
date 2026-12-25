@@ -18,26 +18,13 @@ I'm a Computer Science student interested in software development, problem-solvi
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-**Languages**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Web & Databases**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,mysql,git,github,linux,vscode&theme=dark" alt="C++, Python, JavaScript, HTML, CSS, MySQL, Git, GitHub, Linux and VS Code"/>
+  </a>
+</p>
 
 ---
 
@@ -78,7 +65,10 @@ A few areas I'm actively working on:
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/M-Shariq1/M-Shariq1/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M-Shariq1/M-Shariq1/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/M-Shariq1/M-Shariq1/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph"/>
+  </picture>
 </p>
 
 ---
